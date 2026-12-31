@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "ntmrw",
+    "name": "NTM Rewind",
+    "description": "A backport of HBM's Nuclear Tech Mod for older Minecraft versions",
+    "mcversion": "1.6.4",
+    "version": "1.0.27_X5911",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["iamnotmega"],
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
