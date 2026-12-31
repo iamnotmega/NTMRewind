@@ -1,4 +1,4 @@
-# NTM Rewind
+# NTM Rewind for Minecraft 1.6.4
 
 A backport of HBM's Nuclear Tech Mod for older Minecraft versions.
 
