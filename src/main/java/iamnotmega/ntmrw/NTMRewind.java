@@ -9,6 +9,6 @@ public class NTMRewind {
 	LogAgent LOGGER = new LogAgent("NTMRewind", "NTMRewind", "NTMRewind");
 
 	public NTMRewind() {
-		LOGGER.logInfo("Successfully loaded mod NTMRewind");
+		LOGGER.logInfo("Successfully loaded mod");
 	}
 }
